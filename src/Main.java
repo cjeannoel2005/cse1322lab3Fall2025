@@ -32,6 +32,16 @@ public class Main {
 
                break;
                case 2:
+                   theatherAttributes ticketsSale = new theatherAttributes();
+                   System.out.println("how many ticekts do you want to buy ? ");
+                   int ticketsBought = scan.nextInt();
+                   if(ticketsBought <= 50) {
+                      double newAvailabletickets= theather.availableSeats - ticketsBought;
+                   }
+                      else{
+                          System.out.println("You have bought more tickets than available. Try again");
+                          break;
+                   }
                    break;
                    case 3:
 
