@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-
+// test out the changes
 public class Main {
     public static void main(String[] args) {
  // to use the theaterattributes
