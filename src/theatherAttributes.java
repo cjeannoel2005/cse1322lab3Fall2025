@@ -1,5 +1,5 @@
 public class theatherAttributes {
-    public int avaibleSeats;
+    public int availableSeats;
     public int ticketPrice ;
     public int popcornPrice ;
     public int sodaPrice ;
@@ -7,7 +7,7 @@ public class theatherAttributes {
     public float currentBalance;
 
     public theatherAttributes(){
-        this.avaibleSeats = 50;
+        this.availableSeats = 50;
         this.ticketPrice = 30;
         this.popcornPrice = 25;
         this.sodaPrice = 10;

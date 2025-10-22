@@ -38,19 +38,58 @@ public class Main {
                        System.out.println("Do you want sell to popcorn ");
                        break;
                        case 4:
-                           // shows the current balance for the program
-                           System.out.println("the current balance is " +theather.currentBalance);
+                           //end the movie session
+                           //reset the number of seats to 50
+                            theatherAttributes updatedAvailableSeats = new theatherAttributes();
+                            updatedAvailableSeats.availableSeats = theather.availableSeats;
+                            theather.availableSeats = 50;
+                            System.out.println("The new total number of availables seats has been set to :" +updatedAvailableSeats.availableSeats
+                            + " seats");
+
                            break;
 
                            case 5:
-                               // shows the price of a ticket and the snack
-                               System.out.println("the ticket price is :"+theather.ticketPrice );
-                               System.out.println("Snacks prices are as follows: popcorn" + theather.popcornPrice + "" +
-                                       "candy price: "+ theather.candyPrice + " and soda prices " + theather.sodaPrice);
+                               theatherAttributes updatedAtributes = new theatherAttributes();
+
+                               /// this is the update the confection case
+                               System.out.println("What confection do you want the change the price of ?");
+                               String confectionSelection = scan.next();
+
+                               if(confectionSelection.equals("soda")) {
+                            System.out.print("Enter the new price of soda: ");
+                               updatedAtributes.sodaPrice = scan.nextInt();
+                               System.out.println("the new price of soda is: "+ updatedAtributes.sodaPrice);
+                               }
+
+                               else if(confectionSelection.equals("popcorn")) {
+                                   System.out.print("Enter the new price of popcorn: ");
+                                   updatedAtributes.popcornPrice = scan.nextInt();
+                                   System.out.print("the new price of popcorn is : "+ updatedAtributes.popcornPrice);
+                               }
+                               else if(confectionSelection.equals("candy")) {
+                            System.out.print("Enter the new price of candy :");
+                            updatedAtributes.candyPrice = scan.nextInt();
+                               System.out.print("the new price of the candy is : "+ updatedAtributes.candyPrice);
+                               }
+
+                               else{
+                                   System.out.println("Invalid selection");
+                               }
 
                                break;
-                               case 6:
+           case 6:
+               // shows the current balance for the program
+               System.out.println("the current balance is " +theather.currentBalance);
+               break;
+           case 7:
+               // shows the price of a ticket and the snack
+               System.out.println("the ticket price is :"+theather.ticketPrice );
+               System.out.println("Snacks prices are as follows: popcorn" + theather.popcornPrice + "" +
+                       "candy price: "+ theather.candyPrice + " and soda prices " + theather.sodaPrice);
+               break;
 
+                               case 8:
+                                     System.out.println("this is the end of the program !!");
                                    break;
        }
 
